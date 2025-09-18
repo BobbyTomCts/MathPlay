@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Two Player Math Game</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Two Player Math Game</h1>
+        
+        <!-- Start Screen -->
+        <div id="start-screen" class="screen">
+            <button id="start-btn" class="btn">Start Game</button>
+        </div>
+        
+        <!-- Game Screen -->
+        <div id="game-screen" class="screen hidden">
+            <div class="timer">
+                Time: <span id="timer">60</span>s
+            </div>
+            
+            <div class="equation">
+                <span id="equation">1 + 5</span>
+            </div>
+            
+            <div class="players">
+                <div class="player">
+                    <h3>Player 1</h3>
+                    <div class="score">Score: <span id="score1">0</span></div>
+                    <input type="number" id="answer1" placeholder="Your answer">
+                </div>
+                
+                <div class="player">
+                    <h3>Player 2</h3>
+                    <div class="score">Score: <span id="score2">0</span></div>
+                    <input type="number" id="answer2" placeholder="Your answer">
+                </div>
+            </div>
+        </div>
+        
+        <!-- End Screen -->
+        <div id="end-screen" class="screen hidden">
+            <h2 id="winner-text">Game Over!</h2>
+            <div id="final-scores">
+                <p>Player 1: <span id="final-score1">0</span></p>
+                <p>Player 2: <span id="final-score2">0</span></p>
+            </div>
+            <button id="restart-btn" class="btn">Play Again</button>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
